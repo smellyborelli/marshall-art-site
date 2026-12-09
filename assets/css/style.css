@@ -273,6 +273,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-o
 /* ---------- gallery: before & after ---------- */
 
 .gallery-page .page-head { padding: 44px 0 6px; text-align: center; }
+.gallery-page .page-head { padding-bottom: 0; }
 
 .gallery-page h1 {
   font-family: var(--serif);
@@ -310,7 +311,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-o
   font-weight: 400;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  text-align: center;
+  text-align: left;
   color: var(--ink-soft);
 }
 
@@ -322,12 +323,13 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-o
   color: var(--ink);
 }
 
-.gallery-intro { padding: 26px 0 8px; }
+.gallery-intro { padding: 34px 0; }
 
 .gallery-intro p {
   max-width: 62ch;
   margin: 0 auto;
-  text-align: center;
+  text-align: justify;
+  hyphens: auto;
   color: var(--ink-soft);
 }
 
