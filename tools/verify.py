@@ -97,7 +97,7 @@ for key, (rel, _) in PAGES.items():
         f"{key} footer NAP")
 
 print("\n=== no stray pages ===")
-allowed = {"index.html", "gallery/index.html", "gallery-1/index.html", "thanks/index.html"}
+allowed = {"index.html", "gallery/index.html", "gallery-1/index.html", "thanks/index.html", "faq/index.html", "testimonials/index.html"}
 stray = []
 for p in sorted(SITE.rglob("*.html")):
     rel = p.relative_to(SITE)
@@ -113,7 +113,7 @@ allowed_root_files = {
     "apple-touch-icon.png", "favicon.png", "index.html", "robots.txt",
     "sitemap.xml",
 }
-allowed_root_dirs = {"assets", "gallery", "gallery-1", "thanks", "tools", "hooks"}
+allowed_root_dirs = {"assets", "gallery", "gallery-1", "thanks", "tools", "hooks", "faq", "testimonials"}
 stray_root = []
 for entry in sorted(SITE.iterdir()):
     name = entry.name
@@ -142,6 +142,22 @@ for p in sorted(SITE.rglob("*")):
         continue
     stray_images.append(str(rel))
 chk(not stray_images, "images live under assets", ", ".join(stray_images))
+
+print("\n=== placeholder pages not in sitemap ===")
+import xml.etree.ElementTree as ET
+
+ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+sm_root = ET.parse(SITE / "sitemap.xml").getroot()
+sm_locs = [(el.text or "").strip() for el in sm_root.findall("sm:url/sm:loc", ns)]
+placeholder_in_sitemap = []
+for loc in sm_locs:
+    after_scheme = loc.split("://", 1)[1] if "://" in loc else loc
+    path = after_scheme.split("/", 1)[1] if "/" in after_scheme else ""
+    path = path.strip("/")
+    target = (SITE / path / "index.html") if path else (SITE / "index.html")
+    if target.is_file() and "PLACEHOLDER" in target.read_text(encoding="utf-8"):
+        placeholder_in_sitemap.append(loc)
+chk(not placeholder_in_sitemap, "placeholder pages not in sitemap", ", ".join(placeholder_in_sitemap))
 
 print(f"\n{'='*50}\nRESULT: {'ALL PASS' if not fails else str(len(fails)) + ' FAILURES'}")
 sys.exit(1 if fails else 0)

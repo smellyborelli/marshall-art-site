@@ -1,6 +1,125 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://marshallartrestorations.com/</loc></url>
-  <url><loc>https://marshallartrestorations.com/gallery/</loc></url>
-  <url><loc>https://marshallartrestorations.com/gallery-1/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://marshallartrestorations.com/</loc>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/restored-landscape-oil-painting-after-fire.webp</image:loc>
+      <image:title>This oil painting suffered damage when the owner's house had a fire. We were able to restore it. — Marshall Art Restorations, Maine.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/framed-pastoral-painting-studio-easel.webp</image:loc>
+      <image:title>A framed 19th-century pastoral oil painting on the studio easel. — Marshall Art Restorations, Maine.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://marshallartrestorations.com/gallery/</loc>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/flaking-oil-painting-before-cleaning.webp</image:loc>
+      <image:title>Before restoration: the black oil paint was flaking off the canvas. — Marshall Art Restorations, Maine.</image:title>
+      <image:caption>All of the black (oil) paint was flaking off.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/flaking-oil-painting-cleaned-varnished-after.webp</image:loc>
+      <image:title>After restoration: the oil painting cleaned, in-painted, and varnished. — Marshall Art Restorations, Maine.</image:title>
+      <image:caption>After: Cleaned; In-painted; varnished.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/howard-child-portrait-fire-damage-before.webp</image:loc>
+      <image:title>Before restoration: the oil portrait of &quot;Howard&quot;, damaged in a fire. — Marshall Art Restorations, Maine.</image:title>
+      <image:caption>Oil painting of &quot;Howard&quot;. Suffered damage in a fire.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/howard-child-portrait-restored-after.webp</image:loc>
+      <image:title>After restoration: cleaned front and back, in-painted, and varnished to preserve the painting. — Marshall Art Restorations, Maine.</image:title>
+      <image:caption>After: Cleaned front and back; in-painting; varnish to preserve painting.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/canvas-puncture-hole-before-repair.webp</image:loc>
+      <image:title>Before restoration: a quarter-sized puncture hole in thin, old canvas. — Marshall Art Restorations, Maine.</image:title>
+      <image:caption>Quarter-sized hole puncture through thinning canvas.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/canvas-puncture-repaired-after.webp</image:loc>
+      <image:title>After restoration: the oil painting cleaned and the hole repaired. — Marshall Art Restorations, Maine.</image:title>
+      <image:caption>After: Oil painting cleaned; hole repaired.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/horses-tin-sign-flaking-paint-before.webp</image:loc>
+      <image:title>Before restoration: paint flaking on an oil painting on a tin sign. — Marshall Art Restorations, Maine.</image:title>
+      <image:caption>Oil painting on tin sign. Paint flaking.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/tin-sign-reverse-flaking-paint-before.webp</image:loc>
+      <image:title>Before restoration: the reverse of the horse painting, an original tin sign of a flag, with flaking paint. — Marshall Art Restorations, Maine.</image:title>
+      <image:caption>Back of horse painting: original tin sign of flag. Paint flaking. Stabilised paint; varnished to secure paint.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/tin-sign-paint-stabilised-after.webp</image:loc>
+      <image:title>After restoration: the reverse of the tin sign, paint stabilised and varnished. — Marshall Art Restorations, Maine.</image:title>
+      <image:caption>After: Back left uncovered to view.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/tempera-painting-deterioration-before.webp</image:loc>
+      <image:title>Before restoration: a tempera painting, dirty, with missing and flaked paint. — Marshall Art Restorations, Maine.</image:title>
+      <image:caption>Tempera painting was deteriorating due to environmental influences. Missing/flaked paint substantial.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/tempera-painting-restored-after.webp</image:loc>
+      <image:title>After restoration: cleaned front and back, stabilised, in-painted, and given UV protective varnish. — Marshall Art Restorations, Maine.</image:title>
+      <image:caption>After: Cleaned front and back; stabilised paint; in-painted missing/flaked areas; UV protective varnish.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/oil-painting-cracks-holes-closeup-before.webp</image:loc>
+      <image:title>Before restoration: close-up of hundreds of holes and cracks, with fading and flaking paint. — Marshall Art Restorations, Maine.</image:title>
+      <image:caption>Close-up: Hundreds of holes/cracks, deterioration of particular colours; fading/flaking.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/oil-painting-cracks-filled-after.webp</image:loc>
+      <image:title>After restoration: all cracks and holes filled, in-painted, and given UV protective varnish. — Marshall Art Restorations, Maine.</image:title>
+      <image:caption>After: All cracks and holes filled; in-painted; UV protective varnish.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/oil-painting-environmental-damage-before.webp</image:loc>
+      <image:title>Before restoration: an oil painting with years of environmental damage. — Marshall Art Restorations, Maine.</image:title>
+      <image:caption>Oil painting with years of environmental damage.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/oil-painting-cleaned-new-varnish-after.webp</image:loc>
+      <image:title>After restoration: varnish removed, cleaned, in-painted, and revarnished. — Marshall Art Restorations, Maine.</image:title>
+      <image:caption>After: Varnish removed/cleaned; In-painting; new varnish.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/19th-century-painting-heavy-damage-before.webp</image:loc>
+      <image:title>Before restoration: a 19th century oil painting with heavy environmental damage. — Marshall Art Restorations, Maine.</image:title>
+      <image:caption>19th Century oil painting with heavy environmental damage.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/19th-century-painting-restored-after.webp</image:loc>
+      <image:title>After restoration: varnish removed, cleaned, in-painted, and given UV protective varnish. — Marshall Art Restorations, Maine.</image:title>
+      <image:caption>After: Varnish removal/cleaned; in-painting; UV protective varnish.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://marshallartrestorations.com/gallery-1/</loc>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/rural-landscape-farmstead-painting.webp</image:loc>
+      <image:title>19th-century rural landscape oil painting with a cottage, barn, and white horse. — Marshall Art Restorations, Maine.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/farmstead-cottage-white-horse-painting.webp</image:loc>
+      <image:title>Farmstead scene oil painting with a vine-covered cottage and a white horse. — Marshall Art Restorations, Maine.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/impressionist-harbor-scene-painting.webp</image:loc>
+      <image:title>Impressionist-style oil painting of a misty harbor with moored boats. — Marshall Art Restorations, Maine.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/harbor-quay-arcade-painting.webp</image:loc>
+      <image:title>Harbor scene oil painting of a quay with an arcaded waterfront building. — Marshall Art Restorations, Maine.</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://marshallartrestorations.com/assets/images/meynell-harbor-rowboats-painting.webp</image:loc>
+      <image:title>Oil painting of rowboats and tall-masted ships in a foggy harbor. — Marshall Art Restorations, Maine.</image:title>
+    </image:image>
+  </url>
 </urlset>
